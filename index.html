@@ -51,11 +51,6 @@
       body {
         font-family: 'Gaegu', cursive;
       }
-
-      /* Cute Cursor */
-      /* * {
-        cursor: url('https://cdn.custom-cursor.com/db/cursor/32/arrow2764.png'), auto !important;
-      } */
     </style>
     <script type="importmap">
     {
@@ -68,8 +63,11 @@
     }
     </script>
   </head>
-  <body class="bg-[#FFFDF9] text-gray-800 antialiased overflow-hidden fixed w-full h-full">
-    <div id="root" class="h-full w-full overflow-hidden bg-dot-pattern [background-size:20px_20px]"></div>
+  <body class="bg-[#FFFDF9] text-gray-800 antialiased min-h-screen">
+    <!-- Fixed Background Layer -->
+    <div class="fixed inset-0 z-[-1] bg-dot-pattern [background-size:20px_20px] pointer-events-none"></div>
+    
+    <div id="root" class="w-full min-h-screen"></div>
     <script type="module" src="./index.tsx"></script>
   </body>
 </html>
