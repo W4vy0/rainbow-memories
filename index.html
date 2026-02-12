@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>다시, 너희와 함께</title>
+    
+    <!-- Google Fonts: Gaegu for handwriting feel -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Gaegu:wght@300;400;700&display=swap" rel="stylesheet">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Gaegu', 'Pretendard', 'sans-serif'], // Main font changed to Gaegu
+              display: ['Gaegu', 'cursive'],
+            },
+            colors: {
+              'y2k-pink': '#FFB7B2',
+              'y2k-blue': '#AEC6CF',
+              'y2k-yellow': '#FDFD96',
+              'y2k-lavender': '#E6E6FA',
+              'haru-base': '#FFDAC1',
+              'haru-accent': '#FF9AA2',
+              'luna-base': '#E2F0CB',
+              'luna-accent': '#B5EAD7',
+              'paper': '#FFFAFA',
+            },
+            backgroundImage: {
+              'dot-pattern': 'radial-gradient(#E5E7EB 1px, transparent 1px)',
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      /* Hide scrollbar for clean mobile look */
+      .no-scrollbar::-webkit-scrollbar {
+        display: none;
+      }
+      .no-scrollbar {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+      }
+      
+      body {
+        font-family: 'Gaegu', cursive;
+      }
+
+      /* Cute Cursor */
+      /* * {
+        cursor: url('https://cdn.custom-cursor.com/db/cursor/32/arrow2764.png'), auto !important;
+      } */
+    </style>
+    <script type="importmap">
+    {
+      "imports": {
+        "lucide-react": "https://esm.sh/lucide-react@^0.563.0",
+        "react/": "https://esm.sh/react@^19.2.4/",
+        "react": "https://esm.sh/react@^19.2.4",
+        "react-dom/": "https://esm.sh/react-dom@^19.2.4/"
+      }
+    }
+    </script>
+  </head>
+  <body class="bg-[#FFFDF9] text-gray-800 antialiased overflow-hidden fixed w-full h-full">
+    <div id="root" class="h-full w-full overflow-hidden bg-dot-pattern [background-size:20px_20px]"></div>
+  </body>
+</html>
